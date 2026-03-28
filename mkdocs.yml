@@ -1,0 +1,39 @@
+site_name: ARM SMMU Spec (IHI 0070)
+site_url: https://smmu.virtever.com
+
+theme:
+  name: material
+  language: en
+  palette:
+    scheme: default
+    primary: blue grey
+    accent: blue
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - tables
+  - toc:
+      permalink: true
+
+docs_dir: docs
+site_dir: site
