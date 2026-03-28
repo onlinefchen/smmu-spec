@@ -25,7 +25,8 @@ jobs:
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
-          wranglerVersion: '3.99.0'
+          wranglerVersion: '4.78.0'
+          packageManager: 'npm'
           apiToken: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy site --project-name smmu-spec --branch master --commit-dirty=true
